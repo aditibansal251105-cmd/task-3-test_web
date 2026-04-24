@@ -1,0 +1,31 @@
+<style>
+    *{
+        margin: 0;
+        padding:5px;
+    }
+    .head {
+        color: darkblue;
+    }
+    #bglime{
+        background-color: yellowgreen;
+    }
+.head span{
+    color: red;
+}
+p{
+    color: white;
+}
+#para{
+    color: green;
+}
+p span{
+    color: black;
+    font-size: 24px;
+}
+a:link{
+    background-color: yellow;
+}
+#link{
+    background-color: magenta;
+}
+</style>
